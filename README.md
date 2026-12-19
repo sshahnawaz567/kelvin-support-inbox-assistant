@@ -2,6 +2,75 @@
 
 A local Python prototype for the supplied support inbox. It matches service requests to the ticket export, prepares drafts and routes exceptions for human review. No email is sent and no external model or API is called.
 
+## Architecture
+
+The current prototype reads a JSON export. It has no live mailbox connection.
+
+```text
+client-inbox.json (emails + ticket snapshot)
+                  |
+                  v
+          process_inbox.py
+                  |
+       Read subject and body
+                  |
+                  v
+     Local rules / intent screening
+                  |
+       Extract exact ticket IDs
+                  |
+       Match snapshot if possible
+                  |
+                  v
+            Routing decision
+       +----------+-----------+
+       |          |           |
+       v          v           v
+  Draft for    Human /     Urgent or
+  review       team route  restricted review
+       |          |           |
+       +----------+-----------+
+                  |
+                  v
+    results/inbox-results.json
+                  |
+               review.py
+                  |
+     Approve / reject / edit draft
+                  |
+                  v
+       results/reviews.json
+```
+
+Every message receives a result with a pending approval status. For example, `m05` matches `SR-40087` and gets a status draft for review. `m08` routes to restricted review, and `m11` routes to urgent review. Routes are recommendations in the output file. No team notification or email delivery occurs.
+
+### Future production architecture
+
+A guarded agentic workflow could connect to a live, read-only ticket API and use verified context to propose replies. Privacy screening and access controls should run before any model call. Human approval remains necessary for sensitive, uncertain and high-risk cases.
+
+```text
+Support mailbox / API
+          |
+          v
+ Privacy screening and access controls
+          |
+          v
+   Guarded agent router <--> Read-only live ticket API
+          |
+     Validate draft and risk
+          |
+     +----+----------------+
+     |                     |
+     v                     v
+ Low-risk draft       Human approval
+     |                     |
+     +----------+----------+
+                |
+         Audit and monitoring
+```
+
+This is a proposed extension. The current implementation uses local rules and a snapshot, with no agent, live API or sending capability.
+
 ## Run
 
 Install Python 3.10 or newer. No third-party packages or API keys are needed.
