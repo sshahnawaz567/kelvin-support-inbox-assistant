@@ -1,0 +1,8 @@
+results/reviews.json
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+edited-draft*.txt

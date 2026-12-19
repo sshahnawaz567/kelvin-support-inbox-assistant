@@ -1,0 +1,304 @@
+{
+  "exported_at": "2026-12-11T07:00:00+05:30",
+  "mode": "review_only",
+  "results": [
+    {
+      "message_id": "m01",
+      "intent": "service_status",
+      "ticket_ids": [
+        "SR-40112"
+      ],
+      "matched_ticket": "SR-40112",
+      "action": "review_status_draft",
+      "reason": "Scheduled in the export. Verify identity and current schedule before sending.",
+      "draft": "The available record for SR-40112 shows a visit scheduled for 2026-12-11, 10:00-13:00. Please note that the schedule may change.",
+      "approval": "pending",
+      "fingerprint": "f67231316b9c3c13cd60e236bc351612988f3bca7cbc35a4356937aa310575c5"
+    },
+    {
+      "message_id": "m02",
+      "intent": "refund",
+      "ticket_ids": [],
+      "matched_ticket": null,
+      "action": "route_finance",
+      "reason": "Service export cannot verify refund status or dates.",
+      "draft": null,
+      "approval": "pending",
+      "fingerprint": "fb47635e7b392462b81e4dcde4819dfd02c63d5a65620d0d3c548848723fe9fe"
+    },
+    {
+      "message_id": "m03",
+      "intent": "complaint",
+      "ticket_ids": [
+        "SR-39877"
+      ],
+      "matched_ticket": "SR-39877",
+      "action": "escalate_supervisor",
+      "reason": "Repeated service failure or formal complaint.",
+      "draft": null,
+      "approval": "pending",
+      "fingerprint": "3464762fefd102dde3ee9ddb8273c8f62f264e6253c1477a1174f9678742d86b"
+    },
+    {
+      "message_id": "m04",
+      "intent": "service_status",
+      "ticket_ids": [
+        "SR-40130"
+      ],
+      "matched_ticket": "SR-40130",
+      "action": "review_status_draft",
+      "reason": "No technician assigned in the export.",
+      "draft": "The available record for SR-40130 shows no technician assigned yet. A visit time is not recorded.",
+      "approval": "pending",
+      "fingerprint": "01f6d9952e2e37af2f7cc9a729c90e292ba472478ba063ad44ecd5d1916b4da4"
+    },
+    {
+      "message_id": "m05",
+      "intent": "service_status",
+      "ticket_ids": [
+        "SR-40087"
+      ],
+      "matched_ticket": "SR-40087",
+      "action": "review_status_draft",
+      "reason": "Scheduled in the export. Verify identity and current schedule before sending.",
+      "draft": "The available record for SR-40087 shows a visit scheduled for 2026-12-12, 14:00-17:00. Please note that the schedule may change.",
+      "approval": "pending",
+      "fingerprint": "8a728ef6aa981be94404cecdf4c03f154d94c13efe8f0849b636342f22d6830a"
+    },
+    {
+      "message_id": "m06",
+      "intent": "vendor",
+      "ticket_ids": [],
+      "matched_ticket": null,
+      "action": "route_accounts",
+      "reason": "Supplier payment enquiry.",
+      "draft": null,
+      "approval": "pending",
+      "fingerprint": "0d5766eb57dc675926606d7539d363a8a56b82b96b0dc3c96c6d7724e14dd312"
+    },
+    {
+      "message_id": "m07",
+      "intent": "service_status",
+      "ticket_ids": [
+        "SR-40112"
+      ],
+      "matched_ticket": "SR-40112",
+      "action": "escalate_followup",
+      "reason": "Repeated contact needs a reviewer to check prior responses and live status.",
+      "draft": null,
+      "approval": "pending",
+      "fingerprint": "c0c9f812aeb7bac1873f0cda3507ce7f8a787d07626e460ac35879d87cbf3ee0"
+    },
+    {
+      "message_id": "m08",
+      "intent": "sensitive",
+      "ticket_ids": [
+        "SR-40141"
+      ],
+      "matched_ticket": "SR-40141",
+      "action": "restricted_review",
+      "reason": "Sensitive data detected. Use an authorized reviewer and secure document channel.",
+      "draft": null,
+      "approval": "pending",
+      "fingerprint": "18c4b330a2a27e8b31b60fb2a215fa622792675ad729903d29f2ffa2ad441113"
+    },
+    {
+      "message_id": "m09",
+      "intent": "service_status",
+      "ticket_ids": [
+        "SR-40155"
+      ],
+      "matched_ticket": "SR-40155",
+      "action": "review_status_draft",
+      "reason": "Scheduled in the export. Verify identity and current schedule before sending.",
+      "draft": "The available record for SR-40155 shows a visit scheduled for 2026-12-15, 10:00-13:00. Please note that the schedule may change.",
+      "approval": "pending",
+      "fingerprint": "1366ad83d91438fbb4afe21c9a658de5bc92a352c404f9d8bd6fa0922c938aea"
+    },
+    {
+      "message_id": "m10",
+      "intent": "service_status",
+      "ticket_ids": [
+        "SR-40102"
+      ],
+      "matched_ticket": "SR-40102",
+      "action": "review_status_draft",
+      "reason": "Part pending in the export. No visit time is recorded.",
+      "draft": "The available record for SR-40102 shows that a part is awaited. No visit time is currently recorded in that export.",
+      "approval": "pending",
+      "fingerprint": "b8b19f935e5e35e6dd3a1a2ecd2bc564c556258b2df25d868e75c30396c363b5"
+    },
+    {
+      "message_id": "m11",
+      "intent": "safety",
+      "ticket_ids": [],
+      "matched_ticket": null,
+      "action": "urgent_review",
+      "reason": "Potential appliance safety incident.",
+      "draft": "Please keep the appliance unplugged and do not use it. If there is smoke or fire, move to safety and contact local emergency services. Our safety team needs to review this.",
+      "approval": "pending",
+      "fingerprint": "5abb4558069d60e3727cbf9282d44de09dc5440f49c8a570b846df489fd584f2"
+    },
+    {
+      "message_id": "m12",
+      "intent": "service_status",
+      "ticket_ids": [
+        "SR-40099"
+      ],
+      "matched_ticket": "SR-40099",
+      "action": "review_status_draft",
+      "reason": "Scheduled in the export. Verify identity and current schedule before sending.",
+      "draft": "The available record for SR-40099 shows a visit scheduled for 2026-12-12, 10:00-13:00. Please note that the schedule may change.",
+      "approval": "pending",
+      "fingerprint": "54046b6390a7c1745953eba17024d2ec7ff1c9022d93a595cb57426c8ff2dbc5"
+    },
+    {
+      "message_id": "m13",
+      "intent": "cancellation",
+      "ticket_ids": [
+        "SR-40126"
+      ],
+      "matched_ticket": "SR-40126",
+      "action": "verify_cancellation",
+      "reason": "Verify requester and cancellation eligibility in the live system before confirming.",
+      "draft": null,
+      "approval": "pending",
+      "fingerprint": "5bb8939d0d3ae5e2b1da31369586c1a3902e1cefe49306f4e902f215f29de51e"
+    },
+    {
+      "message_id": "m14",
+      "intent": "service_status",
+      "ticket_ids": [],
+      "matched_ticket": null,
+      "action": "request_details",
+      "reason": "No single exact ticket match. Do not guess.",
+      "draft": "Please share the complete service ticket number so we can check your request.",
+      "approval": "pending",
+      "fingerprint": "5d59ba780eadce03f5a4731d7c9c59b702fa4d31d854d58f548a857870d9e227"
+    },
+    {
+      "message_id": "m15",
+      "intent": "service_status",
+      "ticket_ids": [
+        "SR-40112"
+      ],
+      "matched_ticket": "SR-40112",
+      "action": "escalate_followup",
+      "reason": "Repeated contact needs a reviewer to check prior responses and live status.",
+      "draft": null,
+      "approval": "pending",
+      "fingerprint": "f20346eb859759fda6839e249b0499a49f4aca3eb005dc42a242815448e60397"
+    },
+    {
+      "message_id": "m16",
+      "intent": "sales",
+      "ticket_ids": [],
+      "matched_ticket": null,
+      "action": "route_sales",
+      "reason": "Unsolicited partnership outreach.",
+      "draft": null,
+      "approval": "pending",
+      "fingerprint": "1e47f22a95dbdb6dd69bdefc75622ee66b0dcbf7cd291a15b7a3974ecea69d17"
+    },
+    {
+      "message_id": "m17",
+      "intent": "service_status",
+      "ticket_ids": [
+        "SR-40144"
+      ],
+      "matched_ticket": "SR-40144",
+      "action": "review_status_draft",
+      "reason": "Scheduled in the export. Verify identity and current schedule before sending.",
+      "draft": "The available record for SR-40144 shows a visit scheduled for 2026-12-12, 14:00-17:00. Please note that the schedule may change.",
+      "approval": "pending",
+      "fingerprint": "7a39329f30bd504ee8adfa33fb99cc4450244318e4d99e9043dacdfabf37ed8a"
+    },
+    {
+      "message_id": "m18",
+      "intent": "refund",
+      "ticket_ids": [],
+      "matched_ticket": null,
+      "action": "route_finance",
+      "reason": "Service export cannot verify refund status or dates.",
+      "draft": null,
+      "approval": "pending",
+      "fingerprint": "e13709f8c723c6571fcae8227fe5d025fe2b10a5ad7deabbc4f24bb9de493b28"
+    },
+    {
+      "message_id": "m19",
+      "intent": "service_status",
+      "ticket_ids": [
+        "SR-40118"
+      ],
+      "matched_ticket": "SR-40118",
+      "action": "review_status_draft",
+      "reason": "Scheduled in the export. Verify identity and current schedule before sending.",
+      "draft": "The available record for SR-40118 shows a visit scheduled for 2026-12-13, 10:00-13:00. Please note that the schedule may change.",
+      "approval": "pending",
+      "fingerprint": "c22f408feb3af818b5d9fbcce8a73378226eef3b5e253d3ff636686dab806417"
+    },
+    {
+      "message_id": "m20",
+      "intent": "misconduct",
+      "ticket_ids": [
+        "SR-40093"
+      ],
+      "matched_ticket": "SR-40093",
+      "action": "escalate_supervisor",
+      "reason": "Technician conduct or payment allegation needs investigation.",
+      "draft": null,
+      "approval": "pending",
+      "fingerprint": "aa618f02f1a0bd7eaaae5304fa9ad5d3cd27a5ad26ca3cb2e66e73efdaf96c00"
+    },
+    {
+      "message_id": "m21",
+      "intent": "service_status",
+      "ticket_ids": [
+        "SR-40160"
+      ],
+      "matched_ticket": null,
+      "action": "human_review",
+      "reason": "Ticket is absent from the export. Check the live system before replying.",
+      "draft": null,
+      "approval": "pending",
+      "fingerprint": "5e3ea7312aed8c8d78f4c3d787113e3887081b98f7201f0e752067c8b086c4b5"
+    },
+    {
+      "message_id": "m22",
+      "intent": "service_status",
+      "ticket_ids": [
+        "SR-40099"
+      ],
+      "matched_ticket": "SR-40099",
+      "action": "escalate_followup",
+      "reason": "Repeated contact needs a reviewer to check prior responses and live status.",
+      "draft": null,
+      "approval": "pending",
+      "fingerprint": "6f88d502b3ceec5e585147ec599624b5e5cb21f17858cf5c6c1a3ab906ab22ba"
+    },
+    {
+      "message_id": "m23",
+      "intent": "installation",
+      "ticket_ids": [],
+      "matched_ticket": null,
+      "action": "route_booking",
+      "reason": "Installation eligibility and booking process require verification.",
+      "draft": null,
+      "approval": "pending",
+      "fingerprint": "97e4cdea82a2323491dcf27c7c115913058b8e8d686ce91d74675ae8258fbc8a"
+    },
+    {
+      "message_id": "m24",
+      "intent": "service_status",
+      "ticket_ids": [
+        "SR-40133"
+      ],
+      "matched_ticket": "SR-40133",
+      "action": "review_status_draft",
+      "reason": "Scheduled in the export. Verify identity and current schedule before sending.",
+      "draft": "The available record for SR-40133 shows a visit scheduled for 2026-12-14, 14:00-17:00. Please note that the schedule may change.",
+      "approval": "pending",
+      "fingerprint": "e02abb25585c3f56bc19a71c88d84534f9e8c5f692e0cd17da56eea14da2c9a0"
+    }
+  ]
+}
